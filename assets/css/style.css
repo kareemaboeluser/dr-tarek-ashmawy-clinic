@@ -146,3 +146,5 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   .js .reveal{opacity:1;transform:none}
   .js .hero__h .mask>span{transform:none}
 }
+
+@media (max-width:600px){.rail{display:block;overflow:visible;scroll-snap-type:none;cursor:auto;border-top:0}.rail .stage{flex:none;border-inline-start:0;border-top:1px solid var(--line);padding-inline:0;padding-block:1.2rem}}
