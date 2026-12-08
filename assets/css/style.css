@@ -153,3 +153,6 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 body{padding-top:26px}
 .mast,.bar,.topbar,.hd,.prog,.progress{top:26px}
 @media (max-width:600px){.dbar{font-size:.7rem}}
+
+/* qa-mono */
+.tag.mono{font-family:"IBM Plex Sans Arabic", system-ui, sans-serif!important}
