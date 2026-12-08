@@ -156,3 +156,5 @@ body{padding-top:26px}
 
 /* qa-mono */
 .tag.mono{font-family:"IBM Plex Sans Arabic", system-ui, sans-serif!important}
+/* qa-typo: Arabic labels never take letter-spacing */
+.strip dt{letter-spacing:normal!important}
